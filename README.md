@@ -78,7 +78,7 @@ Este projeto permite criar vídeos completos de forma automática a partir de um
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/yourusername/ai-social-influencer.git
+git clone https://github.com/idiogo/ai-social-influencer.git
 cd ai-social-influencer
 ```
 
